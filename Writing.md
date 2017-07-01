@@ -14,11 +14,11 @@ date: 日期
 title: Something bad
 date: 2017-6-30
 ---
-```
-```markdown
 ~~中考出分了~~
 
 balabala
 ```
+要注意，--- 前面两个冒号的后面各有一个空格，`~~`在 markdown 中是~~删除线~~的意思
+
 保存(第一话说到的绿色 commit changes)   
 然后大约 30 秒时间，Netlify 会自动更新
