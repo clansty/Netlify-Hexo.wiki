@@ -7,7 +7,7 @@ title: 文章标题
 date: 日期
 ---
 ```
-在下面使用 [markdown 语法](https://b.gao4.pw/markdown)书写
+在下面使用 [markdown 语法](http://www.jianshu.com/p/7a5b4d5696a8)书写
 
 例如    
 ```yaml
