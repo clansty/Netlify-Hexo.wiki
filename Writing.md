@@ -9,14 +9,14 @@ date: 日期
 ```
 在下面使用 [markdown 语法](http://www.jianshu.com/p/7a5b4d5696a8)书写
 
-例如    
+例如
+
+/source/_post/Something.md
 ```yaml
-title: Something bad
+title: Something
 date: 2017-6-30
 ---
-~~中考出分了~~
-
-balabala
+文章内容
 ```
 要注意，--- 前面两个冒号的后面各有一个空格，`~~`在 markdown 中是~~删除线~~的意思
 
